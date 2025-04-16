@@ -1,0 +1,45 @@
+Welcome to the healthcare_agent wiki!
+
+- model to use mistral 7 B
+
+=========
+What is the purpose of this agent?
+What capabilities does it have?
+What technologies or frameworks are you planning to use?
+What problem are you trying to solve?
+==========
+Accept multiple input types (text, image, audio)
+Provide guidance during emergencies
+Trigger actions like calls to emergency services
+Find nearby resources (e.g., open pharmacies)
+Alert emergency contacts
+==========
+For building this with open source resources:
+
+Multimodal Processing:
+
+For text: Hugging Face's transformers library with models like BERT or LLaMA
+For images: Open source computer vision libraries like OpenCV with pre-trained models
+For audio: Whisper by OpenAI (open source) for speech-to-text
+
+
+Decision Making:
+
+Local LLM like Mistral, Llama 2, or Falcon for generating responses
+Decision tree logic for emergency categorization
+
+
+Action Triggers:
+
+APIs for emergency services (where available)
+Geolocation services for finding nearby resources
+SMS/messaging APIs for contacting loved ones
+
+
+Deployment:
+
+Mobile app using React Native or Flutter for cross-platform support
+Edge computing capabilities for offline functionality
+
+===================================
+
