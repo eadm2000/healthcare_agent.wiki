@@ -8,6 +8,8 @@ What capabilities does it have?
 What technologies or frameworks are you planning to use?
 What problem are you trying to solve?
 ==========
+emergency ai agent 👍 
+
 Accept multiple input types (text, image, audio)
 Provide guidance during emergencies
 Trigger actions like calls to emergency services
@@ -42,4 +44,5 @@ Mobile app using React Native or Flutter for cross-platform support
 Edge computing capabilities for offline functionality
 
 ===================================
+<img width="685" alt="image" src="https://github.com/user-attachments/assets/22b2e39e-6680-49f1-9f91-302b7a46db6c" />
 
