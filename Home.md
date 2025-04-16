@@ -45,4 +45,7 @@ Edge computing capabilities for offline functionality
 
 ===================================
 <img width="685" alt="image" src="https://github.com/user-attachments/assets/22b2e39e-6680-49f1-9f91-302b7a46db6c" />
+===================================
+<img width="985" alt="image" src="https://github.com/user-attachments/assets/f1969445-1f36-4159-9861-0654386679db" />
+===================================
 
